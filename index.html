@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Bliss - Premium Artisan Treats</title>
+    <meta name="description"
+        content="Experience the finest artisan chocolate popsicles crafted with just two ingredients - pure indulgence in every bite.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">CHOCOLATE BLISS</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#about" class="nav-link">About us</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Scroll Indicators -->
+    <div class="scroll-indicator left">SCROLL DOWN</div>
+    <div class="scroll-indicator right">SCROLL DOWN</div>
+
+    <!-- Social Links -->
+    <div class="social-links">
+        <a href="#" class="social-icon">Be</a>
+        <a href="#" class="social-icon">Dr</a>
+        <a href="#" class="social-icon">Fb</a>
+        <a href="#" class="social-icon">Tw</a>
+    </div>
+
+    <!-- Connect Link -->
+    <div class="connect-link">
+        <a href="#contact">Connect</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Pure</span>
+                <span class="title-line">Indulgence</span>
+            </h1>
+            <p class="hero-subtitle">Artisan chocolate popsicles crafted to perfection</p>
+        </div>
+
+        <!-- Main Product -->
+        <div class="product-container">
+            <div class="product-main" id="mainProduct">
+                <img src="popsicle-main.png" alt="Chocolate Popsicle" class="product-image">
+            </div>
+
+            <!-- Floating Elements -->
+            <div class="floating-element" data-speed="0.5" style="top: 15%; left: 20%;">
+                <img src="chocolate-chunk-1.png" alt="Chocolate Chunk" class="chunk-image">
+            </div>
+            <div class="floating-element" data-speed="0.8" style="top: 25%; right: 15%;">
+                <img src="chocolate-chunk-2.png" alt="Chocolate Chunk" class="chunk-image">
+            </div>
+            <div class="floating-element" data-speed="0.3" style="bottom: 30%; left: 10%;">
+                <img src="chocolate-chunk-3.png" alt="Chocolate Chunk" class="chunk-image">
+            </div>
+            <div class="floating-element" data-speed="0.6" style="bottom: 20%; right: 25%;">
+                <img src="chocolate-chunk-4.png" alt="Chocolate Chunk" class="chunk-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="quote-container">
+            <h2 class="quote-text">
+                Chocolate makes<br>
+                <span class="highlight">Everything</span> better.
+            </h2>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section id="shop" class="ingredients-section">
+        <div class="ingredients-content">
+            <h2 class="section-title">Just two ingredients.</h2>
+            <p class="section-subtitle">Simplicity meets perfection</p>
+
+            <div class="product-detail">
+                <div class="reveal-image-wrapper">
+                    <div class="reveal-overlay"></div>
+                    <img src="chocolate-detail.png" alt="Chocolate Detail" class="detail-image" id="detailImage">
+                </div>
+
+                <!-- Callout Lines -->
+                <div class="callout callout-1">
+                    <svg class="callout-line" viewBox="0 0 200 100">
+                        <path d="M 0 50 L 200 50" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="none" />
+                    </svg>
+                    <span class="callout-label">Walnuts</span>
+                </div>
+
+                <div class="callout callout-2">
+                    <svg class="callout-line" viewBox="0 0 200 100">
+                        <path d="M 0 50 L 200 50" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="none" />
+                    </svg>
+                    <span class="callout-label">Milk chocolate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Section -->
+    <section id="about" class="premium-section">
+        <div class="premium-content">
+            <h2 class="premium-title">Handcrafted<br>with Love</h2>
+            <p class="premium-text">
+                Each popsicle is carefully crafted by our artisan chocolatiers,
+                using only the finest ingredients sourced from around the world.
+                Experience the perfect balance of rich chocolate and crunchy nuts.
+            </p>
+            <button class="cta-button">Discover More</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Let's Connect</h2>
+            <p class="contact-text">Ready to experience pure chocolate bliss?</p>
+            <div class="contact-info">
+                <a href="mailto:hello@chocolatebliss.com" class="contact-link">hello@chocolatebliss.com</a>
+                <a href="tel:+1234567890" class="contact-link">+1 (234) 567-890</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
